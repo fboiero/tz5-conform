@@ -1,10 +1,11 @@
 {
   "name": "tz5-conform",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Independent conformance checks for Tezos post-quantum accounts (tz5, stateful keyrings, rescue keys)",
   "main": "src/core.mjs",
   "scripts": {
-    "check": "node src/check.mjs"
+    "check": "node src/check.mjs",
+    "generate": "node src/generate-negative.mjs"
   },
   "keywords": [
     "tezos",
@@ -17,6 +18,7 @@
   "author": "Fernando Boiero (UTN-FRVM)",
   "license": "Apache-2.0",
   "dependencies": {
+    "@noble/curves": "^2.5.2",
     "@noble/hashes": "^2.5.1",
     "@noble/post-quantum": "^0.8.2"
   },
