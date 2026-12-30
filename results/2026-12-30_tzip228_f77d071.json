@@ -1,0 +1,13 @@
+{
+  "source": "tezos/tzip!228 @ f77d071014b4892f590bdd7d23af75653eab72c9",
+  "date": "2026-12-30",
+  "runner": "src/core.mjs with @noble/post-quantum 0.8.2 and @noble/hashes 2",
+  "counts": { "pass": 14 },
+  "results": [
+    "keygen/ml-dsa-44", "keygen/slh-dsa-sha2-128s", "keygen/rescue-key",
+    "digest/ed25519", "digest/ml-dsa-44", "verify/ml-dsa-44",
+    "digest/slh-dsa-sha2-128s", "verify/slh-dsa-sha2-128s",
+    "digest/rescue-key", "verify/rescue-key",
+    "keyring/authenticator", "keyring/key/default", "keyring/key/pq", "keyring/key/rescue_key"
+  ]
+}
